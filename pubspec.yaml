@@ -1,0 +1,55 @@
+name: project_sia_sekolah
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 1. Firebase Core & Auth
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  cloud_firestore: ^5.0.0
+
+  # 2. State Management
+  provider: ^6.0.0
+
+  # 3. UI & Utilities
+  google_fonts: ^6.1.0       # Untuk font 'Space Mono' & 'Outfit'
+  intl: ^0.19.0              # Format tanggal/waktu
+
+  # 4. Fitur Ekstra (Sesuai Request)
+  fl_chart: ^0.68.0          # Grafik Nilai
+  pdf: ^3.10.0               # Generate PDF
+  printing: ^5.11.0          # Preview & Share PDF
+  flutter_local_notifications: ^17.0.0 # Notifikasi Lokal
+  flutter_launcher_icons: ^0.13.1
+  shared_preferences: ^2.2.0
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/app_icon.png" # Ganti dengan path logo Anda
+  min_sdk_android: 21 # Minimum API level for Android (default)
+  web:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+    background_color: "#05000a" # Sesuaikan dengan warna latar belakang Cyberpunk/Neon Anda
+    theme_color: "#05000a"
